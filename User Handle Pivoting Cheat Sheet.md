@@ -37,7 +37,7 @@ User handle pivoting is the process of taking a known username or handle from on
 
 ## 6) Third-party tools & archives (use cautiously)
 - **Namecheckup** — profile and domain search.  
-- **Usersearch.org** — cross-platform profile discovery.  
+- **[UserSearch.com](https://usersearch.com/)** — cross-platform profile discovery.  
 - **Social-Searcher.com** — keyword and handle mentions across social/web.  
 - **Wayback Machine** — historical username use on now-deleted profiles.  
 **Caveats:** Many tools return false positives—manual verification is essential.
